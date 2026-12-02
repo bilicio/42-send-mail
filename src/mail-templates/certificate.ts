@@ -68,7 +68,7 @@ export const certificate = (name: string, certificateUrl: string) => `<!DOCTYPE 
 body{margin:0;padding:0}table,td,tr{border-collapse:collapse;vertical-align:top}.ie-container table,.mso-container table{table-layout:fixed}*{line-height:inherit}a[x-apple-data-detectors=true]{color:inherit!important;text-decoration:none!important}
 
 
-table, td { color: #000000; } @media (max-width: 480px) { #u_content_heading_2 .v-container-padding-padding { padding: 40px 30px 15px !important; } #u_content_heading_2 .v-font-size { font-size: 22px !important; } #u_content_heading_2 .v-line-height { line-height: 120% !important; } #u_content_text_3 .v-container-padding-padding { padding: 10px !important; } #u_content_button_1 .v-size-width { width: 65% !important; } #u_content_button_1 .v-container-padding-padding { padding: 10px 10px 40px !important; } #u_content_image_2 .v-src-width { width: 100% !important; } #u_content_image_2 .v-src-max-width { max-width: 100% !important; } #u_content_social_1 .v-container-padding-padding { padding: 30px 10px 10px !important; } #u_content_text_30 .v-container-padding-padding { padding: 5px 10px 30px !important; } #u_content_text_31 .v-container-padding-padding { padding: 30px 10px !important; } }
+table, td { color: #000000; } @media (max-width: 480px) { #u_content_heading_2 .v-container-padding-padding { padding: 40px 30px 15px !important; } #u_content_heading_2 .v-font-size { font-size: 22px !important; } #u_content_heading_2 .v-line-height { line-height: 120% !important; } #u_content_text_3 .v-container-padding-padding { padding: 10px !important; } #u_content_button_1 .v-size-width { width: 65% !important; } #u_content_button_1 .v-container-padding-padding { padding: 10px 10px 15px !important; } #u_content_text_link .v-container-padding-padding { padding: 0px 20px 40px !important; } #u_content_image_2 .v-src-width { width: 100% !important; } #u_content_image_2 .v-src-max-width { max-width: 100% !important; } #u_content_social_1 .v-container-padding-padding { padding: 30px 10px 10px !important; } #u_content_text_30 .v-container-padding-padding { padding: 5px 10px 30px !important; } #u_content_text_31 .v-container-padding-padding { padding: 30px 10px !important; } }
     </style>
   
   
@@ -172,15 +172,30 @@ table, td { color: #000000; } @media (max-width: 480px) { #u_content_heading_2 .
 <table id="u_content_button_1" style="font-family:'Raleway',sans-serif;" role="presentation" cellpadding="0" cellspacing="0" width="100%" border="0">
   <tbody>
     <tr>
-      <td class="v-container-padding-padding" style="overflow-wrap:break-word;word-break:break-word;padding:20px 10px 30px;font-family:'Raleway',sans-serif;" align="left">
-        
+      <td class="v-container-padding-padding" style="overflow-wrap:break-word;word-break:break-word;padding:20px 10px 15px;font-family:'Raleway',sans-serif;" align="left">
+
   <!--[if mso]><style>.v-button {background: transparent !important;}</style><![endif]-->
 <div align="center">
-  <!--[if mso]><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://unlayer.com" style="height:39px; v-text-anchor:middle; width:230px;" arcsize="10.5%"  stroke="f" fillcolor="#000000"><w:anchorlock/><center style="color:#FFFFFF;"><![endif]-->
+  <!--[if mso]><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="${certificateUrl}" style="height:39px; v-text-anchor:middle; width:230px;" arcsize="10.5%"  stroke="f" fillcolor="#000000"><w:anchorlock/><center style="color:#FFFFFF;"><![endif]-->
     <a href="${certificateUrl}" target="_blank" class="v-button v-size-width v-font-size" style="box-sizing: border-box; display: inline-block; text-decoration: none; text-size-adjust: none; text-align: center; color: rgb(255, 255, 255); background: rgb(0, 0, 0); border-radius: 4px; width: 41%; max-width: 100%; word-break: break-word; overflow-wrap: break-word; font-size: 14px; letter-spacing: 0px; line-height: inherit;"><span class="v-line-height" style="display:block;padding:11px 20px 10px;line-height:130%;"><span style="font-size: 14px; line-height: 18.2px;">Acesse aqui seu certificado</span></span>
     </a>
     <!--[if mso]></center></v:roundrect><![endif]-->
 </div>
+
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table id="u_content_text_link" style="font-family:'Raleway',sans-serif;" role="presentation" cellpadding="0" cellspacing="0" width="100%" border="0">
+  <tbody>
+    <tr>
+      <td class="v-container-padding-padding" style="overflow-wrap:break-word;word-break:break-word;padding:0px 60px 30px;font-family:'Raleway',sans-serif;" align="left">
+
+  <div class="v-line-height v-font-size" style="font-size: 12px; color: #555555; line-height: 140%; text-align: center; word-wrap: break-word;">
+    <p style="line-height: 140%; margin: 0px;">Se o bot&atilde;o n&atilde;o funcionar, copie e cole o link abaixo no seu navegador:</p>
+    <p style="line-height: 140%; margin: 5px 0px 0px; word-break: break-all;"><a href="${certificateUrl}" target="_blank" style="color: #000000; text-decoration: underline;">${certificateUrl}</a></p>
+  </div>
 
       </td>
     </tr>
